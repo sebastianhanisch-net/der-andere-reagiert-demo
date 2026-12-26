@@ -38,7 +38,7 @@ def test_titel_im_festen_kopf_und_die_abschnitte_in_der_reihenfolge_des_plans():
     texte = [s.value for s in at.subheader]
     assert [t[:1] for t in texte] == ["🔬", "🔬", "🔬", "🚧", "W"]
     assert texte[-1] == "Was nehme ich wann?"                        # letzter Abschnitt der Seite
-    assert [e.label for e in at.expander] == ["So funktioniert Der andere reagiert auf uns", "📐 Mathematische Formulierung"]
+    assert [e.label for e in at.expander] == ["💬 In einfachen Worten", "So funktioniert Der andere reagiert auf uns", "📐 Mathematische Formulierung"]
     assert len(at.metric) == 2
 
 

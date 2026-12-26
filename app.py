@@ -63,6 +63,17 @@ Weiter unten: drei **🔬 Experimente**, **🚧 Wo die Annahmen enden**, der Exp
 """
 )
 
+# erklaerseite:einfach:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/der-andere-reagiert-erklaert.json, nicht von Hand ändern)
+with st.expander("💬 In einfachen Worten"):
+    st.markdown(
+        """
+Ein fremder Stapler fährt nach fester Regel. Steht unser Stapler neben ihm, wartet er oder weicht aus. Ein Planer, der das weiß, rechnet die Reaktion bei jedem eigenen Zug mit. Ein zweiter Planer hält unseren Stapler nur für ein Hindernis. Beide lösen dieselben Aufgaben. Eine Tabelle zeigt außerdem, was es kostet, die falsche Reaktion anzunehmen: Das kann schlechter sein, als gar keine anzunehmen. Die Demo rechnet an ausgedachten Lagern und sagt, was sie nicht gemessen hat.
+
+[Ausführlich und verständlich erklärt, mit Fachteil](https://sebastianhanisch.net/der-andere-reagiert-erklaert.html)
+        """
+    )
+# erklaerseite:einfach:end
+
 with st.expander("So funktioniert Der andere reagiert auf uns", expanded=True):
     st.markdown(
         """
@@ -199,6 +210,26 @@ st.markdown(
 st.markdown("---")
 
 with st.expander("📐 Mathematische Formulierung"):
+    # erklaerseite:lesehilfe:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/der-andere-reagiert-erklaert.json, nicht von Hand ändern)
+    st.markdown(
+        r"""
+**Lesehilfe.** Gegeben sind das Lager, die Lage, der verborgene Zustand des anderen und seine Regel samt Reaktion. Gesucht ist in jedem Schritt ein Zug, nach dem alle Paletten in möglichst wenigen Zügen auf den Stellplätzen stehen.
+
+| Symbol | Bedeutung |
+|---|---|
+| $x = (c, r, s)$ | Lage: Paletten $c$, unser Feld $r$, sein Feld $s$ (beobachtbar) |
+| $m$ | sein Zustand: Richtung bzw. Auftrag, Takt |
+| $a$ | unser Zug: oben, unten, links, rechts oder warten |
+| $u(x, a)$ | Lage nach unserem Zug |
+| $f(y, m)$ | sein Schritt nach seiner Regel aus der Lage $y$ |
+| $\rho(y, m)$ | seine Reaktion (warten oder ausweichen) aus der Lage $y$ |
+| $N(y)$ | wahr, wenn in $y$ unser Stapler neben ihm steht |
+| $d(x, m)$ | kleinste Zahl von Zügen bis gelöst im Modell |
+
+[Schritt für Schritt erklärt, mit Herleitung und Literatur](https://sebastianhanisch.net/der-andere-reagiert-erklaert.html#fachleute)
+        """
+    )
+    # erklaerseite:lesehilfe:end
     st.markdown(
         r"""
 **Lesehilfe.** Gegeben sind das Lager, die Lage (Paletten, unser Feld, sein Feld), sein verborgener Zustand und seine Regel samt Reaktion. Gesucht ist
